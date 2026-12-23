@@ -86,6 +86,12 @@ In 64-bit mode, traditional segmentation is mostly disabled for ordinary memory 
 Addressing modes describe how an instruction obtains its operand.
 
 ### Register and immediate addressing
+- `mov rax, rbx`: RAX is the destination operand,
+  and RBX is the source operand.
+- `mov rcx, 100`: RCX is the destination operand,
+  and 100 is the source operand.
+- `mov rdx, 0x1234`: RDX is the destination operand,
+  and 0x1234 is the source operand.
 
 ```asm
 mov rax, rbx
