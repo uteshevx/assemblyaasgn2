@@ -8,7 +8,7 @@ The program loads values into registers, demonstrates register relationships and
 
 The `.data` section contains initialized variables, `.bss` reserves space for results, and `.text` contains executable instructions. `db`, `dw` and `dq` define 1, 2 and 8 bytes respectively. `resb` and `resq` reserve bytes and quadwords.
 
-![Initial memory values](docs/docs/screenshots/11initial.png)
+![Initial memory values](docs/screenshots/11initial.png)
 
 ## B. Register Organization
 
